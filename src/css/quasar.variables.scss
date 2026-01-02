@@ -12,14 +12,15 @@
 // to match your app's branding.
 // Tip: Use the "Theme Builder" on Quasar's documentation website.
 
-$primary: #1976d2;
-$secondary: #26a69a;
-$accent: #9c27b0;
+$primary: #1f3d2b; // verde raíz
+$secondary: #3f6f4e; // verde hoja
+$accent: #bfd8c2; // salvia
+$light: #fafaf7; // blanco cálido
+$dark: #1b1b1b;
 
-$dark: #1d1d1d;
-$dark-page: #121212;
+$positive: #3f6f4e;
+$negative: #c0392b;
+$info: #bfd8c2;
+$warning: #c9a227;
 
-$positive: #21ba45;
-$negative: #c10015;
-$info: #31ccec;
-$warning: #f2c037;
+$typography-font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;

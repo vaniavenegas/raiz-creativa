@@ -1,1 +1,60 @@
 // app global css in SCSS form
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Libre+Baskerville:wght@400;700&display=swap');
+
+:root {
+  --rc-title-font: 'Libre Baskerville', serif;
+  --rc-text: #2f2f2f;
+  --rc-muted: #5b5b5b;
+  --rc-bg: #fafaf7;
+  --rc-surface: #ffffff;
+  --rc-leaf-bg: #eff6f1;
+}
+
+/* Helpers */
+.rc-title {
+  font-family: var(--rc-title-font);
+  letter-spacing: 0.2px;
+}
+
+.rc-text {
+  color: var(--rc-text);
+}
+
+.rc-muted {
+  color: var(--rc-muted);
+}
+
+.rc-section {
+  padding: 72px 0;
+  background: var(--rc-bg);
+}
+
+.rc-section--surface {
+  position: relative;
+  background-color: #fafaf7; /* crema base */
+  background-image: url('src/assets/patterns/hojas-background.png');
+  background-repeat: repeat;
+  background-size: 520px; /* AJUSTABLE: 420–700 */
+}
+
+.rc-section--leaf {
+  background-color: var(--rc-leaf-bg);
+  background-image: url('/img/leaf-pattern.png'); /* pon tu patrón aquí */
+  background-repeat: repeat;
+  background-size: 560px;
+  background-position: top left;
+}
+
+.rc-section--leaf .rc-leaf-veil {
+  background: rgba(250, 250, 247, 0.82);
+  border-radius: 24px;
+  padding: 32px;
+}
+
+/* Botón estilo Raíz Creativa */
+.rc-btn {
+  border-radius: 14px;
+  text-transform: none;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
